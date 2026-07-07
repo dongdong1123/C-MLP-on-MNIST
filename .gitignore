@@ -1,0 +1,6 @@
+build/
+*.o
+*.bin
+*.jpg
+mnist_jpg/
+mnist_jpg.zip
